@@ -1,0 +1,12 @@
+# 构建产物
+build/
+
+# Cocos2d-x 引擎源码（独立仓库，体积大；构建时克隆到本目录即可）
+cocos2d/
+
+# IDE / 系统文件
+.vs/
+*.user
+*.suo
+Thumbs.db
+.DS_Store
